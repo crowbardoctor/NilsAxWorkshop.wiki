@@ -1,7 +1,7 @@
 # Enemies
 Gene stealer
 
-* Campaigns
-** Space Hulk Originals
+# Campaigns
+## Space Hulk Originals
 * Suicide Mission
 * Exterminate
