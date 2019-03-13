@@ -2,4 +2,4 @@ Welcome to the NilsAxWorkshop wiki!
 
 Zdoom projects
 
-Dredd
+[Dredd (2012)](https://github.com/crowbardoctor/NilsAxWorkshop/wiki/judgedredd2012)
