@@ -1,2 +1,2 @@
-Weapons
-Locations
+* Weapons
+* Locations
