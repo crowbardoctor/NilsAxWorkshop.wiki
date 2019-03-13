@@ -1,3 +1,2 @@
-### Weapons
-
-### Locations
+Weapons
+Locations
